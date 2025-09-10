@@ -37,5 +37,7 @@
 *.out
 *.app
 
+greeter
+
 # debug information files
 *.dwo
